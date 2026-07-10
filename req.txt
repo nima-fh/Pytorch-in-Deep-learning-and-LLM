@@ -1,0 +1,10 @@
+matplotlib
+numpy
+pandas
+scikit_learn
+transformers 
+datasets 
+evaluate 
+rouge_score 
+loralib 
+peft

@@ -1,0 +1,21 @@
+CSV/
+rand.py
+llm/
+dialogue-summary-training-1783539296/
+checkpoints/
+# Python virtual environment
+llm/
+
+# Hugging Face checkpoints
+dialogue-summary-training-*/
+
+# Trained models
+model/
+my_flan_t5/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
