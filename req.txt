@@ -1,10 +1,83 @@
-matplotlib
+# ===========================
+# Core Deep Learning
+# ===========================
+torch
+torchvision
+torchaudio
+
+# ===========================
+# Hugging Face Ecosystem
+# ===========================
+transformers
+datasets
+accelerate
+peft
+trl
+huggingface_hub
+tokenizers
+sentencepiece
+safetensors
+bitsandbytes
+evaluate
+
+# ===========================
+# Scientific Python
+# ===========================
 numpy
 pandas
-scikit_learn
-transformers 
-datasets 
-evaluate 
-rouge_score 
-loralib 
-peft
+matplotlib
+scipy
+scikit-learn
+tqdm
+
+# ===========================
+# Jupyter
+# ===========================
+jupyter
+ipykernel
+ipywidgets
+
+# ===========================
+# LangChain
+# ===========================
+langchain
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+
+# ===========================
+# LlamaIndex
+# ===========================
+llama-index
+
+# ===========================
+# Vector Databases
+# ===========================
+chromadb
+faiss-cpu
+docarray
+
+# ===========================
+# Document Loaders
+# ===========================
+pypdf
+pymupdf
+unstructured
+python-docx
+openpyxl
+
+# ===========================
+# API & UI
+# ===========================
+fastapi
+uvicorn
+gradio
+streamlit
+
+# ===========================
+# Utilities
+# ===========================
+requests
+python-dotenv
+einops
+protobuf

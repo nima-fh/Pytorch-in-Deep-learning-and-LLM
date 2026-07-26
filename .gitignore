@@ -19,3 +19,98 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+.history/
+
+# =========================
+# Hugging Face
+# =========================
+.cache/
+huggingface/
+hf_cache/
+
+# =========================
+# Model Files
+# =========================
+models/
+checkpoints/
+outputs/
+runs/
+
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.safetensors
+
+# PEFT adapters
+adapter_model.bin
+adapter_model.safetensors
+adapter_config.json
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# TensorBoard
+# =========================
+events.out.tfevents*
+
+# =========================
+# ChromaDB / FAISS
+# =========================
+chroma_db/
+vector_db/
+faiss_index/
+
+# =========================
+# Generated PDFs
+# =========================
+*.pdf
